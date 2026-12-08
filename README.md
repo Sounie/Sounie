@@ -10,7 +10,9 @@ My more recent tech blogs:
 - https://blog.sounie.nz/ 
 - https://blog2.sounie.nz/
 
-In 2026 I got into utilising agentic AI coding tools for designing and developing software. My most recent role was as a back end developer using AI to design and implement new features on a range of services and libraries in the AI domain.
+Since October 2026 I have been collaborating with my brother on some data processing systems for the New Zealand Electricity sector, and dabbling with some AI related hobby projects.
+
+Earlier in the year I got into utilising agentic AI coding tools for designing and developing software at an established AI company where I worked as a back end developer using AI to design and implement new features on a range of services and libraries in the AI domain.
 
 Previously I lived and worked in London, UK for over a decade from the financial crisis of 2008 through Brexit and Covid. I gained a lot of hands on experience with back end technologies, including designing, developing, and deploying microservices into cloud environments starting off with CloudFoundry, then EC2 and ECS on AWS and even some Mesos along the way.
 
